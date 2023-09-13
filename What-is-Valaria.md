@@ -1,0 +1,1 @@
+Valaria is a medical rpg inspired by classics like Zelda, Pokémon, and others. The player will need to explore the world while trying to reclaim the world of Valaria.
